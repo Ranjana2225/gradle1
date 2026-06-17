@@ -16,7 +16,8 @@ pipeline{
       }
     }
     stage('Run'){
-      steps 'gradle run'
+      steps {
+          sh 'gradle run'
     }
   }
 }
